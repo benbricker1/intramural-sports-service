@@ -1,0 +1,6 @@
+@IntramuralSportsService_HostAddress = http://localhost:5159
+
+GET {{IntramuralSportsService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

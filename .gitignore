@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Local database files
+*.mdf
+*.ldf
+
+# Environment files
+.env
